@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^powershell -ExecutionPolicy Bypass -Command \"npm install antigravity\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
